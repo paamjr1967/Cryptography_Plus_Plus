@@ -1,0 +1,173 @@
+id,profile,group,input_bytes,cipher_bytes,record_bytes,vectors,rejected,status
+1,"3DES",providers,32,32,1230,0,0,PASS
+2,"A5/1",punk,32,32,1230,1,0,PASS
+3,"A5/2",punk,32,32,1229,1,0,PASS
+4,"A5/3",punk,14,14,1207,1,0,PASS
+5,"A5/4",punk,14,14,1207,1,0,PASS
+6,"ADFGVX",classical,12,24,1219,0,0,PASS
+7,"ADFGX",classical,12,24,1220,0,0,PASS
+8,"AES-128",providers,32,32,1230,0,0,PASS
+9,"AES-128-CTR",lab,32,32,1230,0,0,PASS
+10,"AES-192",providers,32,32,1230,0,0,PASS
+11,"AES-256",providers,32,32,1229,0,0,PASS
+12,"AES-256-CBC",lab,32,32,1229,0,0,PASS
+13,"AES-256-CTR",lab,32,32,1230,0,0,PASS
+14,"AES-CCM",lab,32,60,1263,0,0,PASS
+15,"AES-CCM-8",lab,32,52,1254,0,0,PASS
+16,"AES-GCM",lab,32,60,1264,0,0,PASS
+17,"AES-GCM-SIV",lab,32,60,1265,0,0,PASS
+18,"AES-PMAC-SIV",extended,32,48,1250,1,2,PASS
+19,"AES-SIV (two AES-256 keys)",lab,32,48,1250,0,0,PASS
+20,"Affine Cipher",classical,12,12,1205,0,0,PASS
+21,"ARIA",providers,32,32,1230,0,0,PASS
+22,"Ascon-128",providers,32,48,1249,0,0,PASS
+23,"Ascon-128a",providers,32,48,1250,0,0,PASS
+24,"Ascon-AEAD128",providers,32,48,1249,0,0,PASS
+25,"Atbash",classical,12,12,1205,0,0,PASS
+26,"Autokey Cipher",classical,12,12,1205,0,0,PASS
+27,"Bacon Cipher",classical,12,60,1264,0,0,PASS
+28,"Beaufort",classical,12,12,1205,0,0,PASS
+29,"Benaloh",public_examples,32,23328,29705,0,0,PASS
+30,"Bifid",classical,12,12,1205,0,0,PASS
+31,"Blowfish",providers,32,32,1229,0,0,PASS
+32,"Blum-Goldwasser",public_examples,32,288,1545,0,0,PASS
+33,"Caesar Cipher",classical,12,12,1205,0,0,PASS
+34,"Camellia",providers,32,32,1231,0,0,PASS
+35,"CAST-128",providers,32,32,1228,0,0,PASS
+36,"CAST-256",providers,32,32,1230,0,0,PASS
+37,"CCM",lab,32,60,1262,0,0,PASS
+38,"ChaCha12",providers,32,32,1230,0,0,PASS
+39,"ChaCha20",providers,32,32,1230,0,0,PASS
+40,"ChaCha20-Poly1305",lab,32,60,1264,0,0,PASS
+41,"ChaCha8",providers,32,32,1231,0,0,PASS
+42,"Chor-Rivest",algebra,32,64,1270,0,0,PASS
+43,"CLEFIA",punk,32,32,1229,1,0,PASS
+44,"Columnar Transposition",classical,12,12,1205,0,0,PASS
+45,"CRAFT",extended,32,32,1230,1,0,PASS
+46,"Cramer-Shoup",public_examples,32,576,1899,0,0,PASS
+47,"Damgård-Jurik",public_examples,32,144,1367,0,0,PASS
+48,"Deoxys-II",native_lab,32,48,1251,0,2,PASS
+49,"DES",providers,32,32,1230,0,0,PASS
+50,"DryGASCON",native_lab,32,48,1249,1,2,PASS
+51,"EAX",lab,32,60,1263,0,0,PASS
+52,"EC-ElGamal",public_examples,32,2145,3808,0,0,PASS
+53,"ECIES",public_examples,32,93,1305,0,0,PASS
+54,"Elephant-Delirium (v2)",providers,32,48,1249,0,0,PASS
+55,"ElGamal",public_examples,32,288,1544,0,0,PASS
+56,"Enigma",punk,12,12,1205,0,0,PASS
+57,"F-FCSR",native_lab,32,32,1229,0,0,PASS
+58,"FEAL",punk,32,32,1230,1,0,PASS
+59,"ForkAE (PAEF-ForkSkinny-128-288)",native_lab,32,48,1249,1,2,PASS
+60,"Four-square",classical,12,12,1205,0,0,PASS
+61,"GCM",lab,32,60,1264,0,0,PASS
+62,"GIFT-128",native_lab,32,32,1230,1,0,PASS
+63,"GIFT-64",native_lab,32,32,1230,1,0,PASS
+64,"GIFT-COFB",providers,32,48,1250,0,0,PASS
+65,"Goldwasser-Micali",public_examples,32,36864,46222,0,0,PASS
+66,"GOST 28147-89",providers,32,32,1229,0,0,PASS
+67,"Grain",providers,32,32,1229,0,0,PASS
+68,"Grain-128",providers,32,32,1229,0,0,PASS
+69,"Grain-128a",native_lab,32,32,1230,0,0,PASS
+70,"Grain-128AEADv2",native_lab,32,40,1239,0,2,PASS
+71,"HC-128",providers,32,32,1229,0,0,PASS
+72,"HC-256",providers,32,32,1230,0,0,PASS
+73,"HIGHT",native_lab,32,32,1229,1,0,PASS
+74,"Hill Cipher (3-symbol blocks)",classical,12,12,1206,0,0,PASS
+75,"HPKE (X25519 / HKDF-SHA256 / ChaCha20-Poly1305)",lab,32,80,1287,0,0,PASS
+76,"IDEA",providers,32,32,1229,0,0,PASS
+77,"IDEA-NXT",native_lab,32,32,1229,1,0,PASS
+78,"ISAP-A-128a",providers,32,48,1249,0,0,PASS
+79,"Jambu",native_lab,32,40,1241,0,2,PASS
+80,"KASUMI",punk,32,32,1230,1,0,PASS
+81,"Khazad",punk,32,32,1229,1,0,PASS
+82,"KLEIN",native_lab,32,32,1230,0,0,PASS
+83,"Kuznyechik",providers,32,32,1230,0,0,PASS
+84,"LBlock",native_lab,32,32,1230,1,0,PASS
+85,"LEA",providers,32,32,1229,0,0,PASS
+86,"LED",native_lab,32,32,1231,1,0,PASS
+87,"LEX",native_lab,32,32,1229,0,0,PASS
+88,"LUC",algebra,32,72,1279,0,0,PASS
+89,"Magma",punk,32,32,1230,1,0,PASS
+90,"MANTIS",native_lab,32,32,1229,1,0,PASS
+91,"MARS",punk,32,32,1230,1,0,PASS
+92,"McEliece",algebra,32,64,1269,0,0,PASS
+93,"Merkle-Hellman",public_examples,32,4608,6819,0,0,PASS
+94,"MICKEY",historical,32,32,1229,0,0,PASS
+95,"MICKEY-128",native_lab,32,32,1230,0,0,PASS
+96,"Midori",native_lab,32,32,1230,1,0,PASS
+97,"MISTY1",punk,32,32,1230,1,0,PASS
+98,"Naccache-Stern",algebra,32,256,1505,0,0,PASS
+99,"Niederreiter",algebra,7,7,1199,0,0,PASS
+100,"Nihilist Cipher (3-digit symbols)",classical,12,36,1235,0,0,PASS
+101,"Noekeon",providers,32,32,1229,0,0,PASS
+102,"NTRU",algebra,32,352,1618,0,0,PASS
+103,"OCB",lab,32,60,1263,0,0,PASS
+104,"Okamoto-Uchiyama",public_examples,32,144,1365,0,0,PASS
+105,"One-Time Pad",lab,32,32,1230,0,0,PASS
+106,"Paillier",public_examples,32,144,1366,0,0,PASS
+107,"Phelix",historical,32,48,1249,2,2,PASS
+108,"PHOTON-Beetle",providers,32,48,1250,0,0,PASS
+109,"Piccolo",native_lab,32,32,1229,1,0,PASS
+110,"Playfair",classical,12,12,1205,0,0,PASS
+111,"Porta Cipher",classical,12,12,1204,0,0,PASS
+112,"PRESENT",lightweight,32,32,1229,0,0,PASS
+113,"PRIDE",native_lab,32,32,1230,1,0,PASS
+114,"PRINCE",native_lab,32,32,1229,1,0,PASS
+115,"QARMA",extended,32,32,1229,1,0,PASS
+116,"Rabbit",punk,32,32,1229,0,0,PASS
+117,"Rabin",public_examples,32,144,1367,0,0,PASS
+118,"Rail Fence",classical,12,12,1205,0,0,PASS
+119,"RC2",providers,32,32,1229,0,0,PASS
+120,"RC4",providers,32,32,1230,0,0,PASS
+121,"RC5",providers,32,32,1230,0,0,PASS
+122,"RC6",providers,32,32,1228,0,0,PASS
+123,"RECTANGLE",native_lab,32,32,1230,1,0,PASS
+124,"Rijndael",providers,32,32,1229,0,0,PASS
+125,"Romulus-N",providers,32,48,1249,0,0,PASS
+126,"ROT13",classical,12,12,1205,0,0,PASS
+127,"ROT47",classical,12,12,1205,0,0,PASS
+128,"Route Cipher",classical,12,12,1204,0,0,PASS
+129,"RSA",lab,32,384,1657,0,0,PASS
+130,"RSA-3072-OAEP + AES-256-GCM",lab,32,444,1732,0,0,PASS
+131,"RSAES-OAEP",lab,32,384,1660,0,0,PASS
+132,"RSAES-PKCS1-v1_5",lab,32,384,1657,0,0,PASS
+133,"SAFER",punk,32,32,1229,1,0,PASS
+134,"SAFER+",native_lab,32,32,1229,1,0,PASS
+135,"SAFER++",historical,32,32,1229,0,0,PASS
+136,"Salsa20",providers,32,32,1230,0,0,PASS
+137,"Saturnin",native_lab,32,64,1269,1,2,PASS
+138,"SCHWAEMM256-128 (SPARKLE)",providers,32,48,1249,0,0,PASS
+139,"Scytale",classical,12,12,1205,0,0,PASS
+140,"SEED",providers,32,32,1229,0,0,PASS
+141,"Serpent",providers,32,32,1229,0,0,PASS
+142,"SHARK",punk,32,32,1231,1,0,PASS
+143,"SIMON",lightweight,32,32,1229,0,0,PASS
+144,"SKINNY",native_lab,32,32,1228,1,0,PASS
+145,"SKINNY-AEAD-M1",native_lab,32,48,1247,1,2,PASS
+146,"Skipjack",providers,32,32,1229,0,0,PASS
+147,"SM4",providers,32,32,1229,0,0,PASS
+148,"SM4-CCM",providers,32,48,1249,0,0,PASS
+149,"SM4-GCM",providers,32,48,1249,0,0,PASS
+150,"SNOW 1.0",native_lab,32,32,1230,1,0,PASS
+151,"SNOW 2.0",native_lab,32,32,1229,1,0,PASS
+152,"SNOW 3G",native_lab,32,32,1230,1,0,PASS
+153,"Sosemanuk",native_lab,32,32,1229,0,0,PASS
+154,"SPECK",lightweight,32,32,1229,0,0,PASS
+155,"Square",punk,32,32,1229,1,0,PASS
+156,"TEA",providers,32,32,1230,0,0,PASS
+157,"Threefish",providers,32,32,1230,0,0,PASS
+158,"TinyJAMBU",native_lab,32,40,1239,1,2,PASS
+159,"Trifid",classical,12,12,1205,0,0,PASS
+160,"Trivium",lightweight,32,32,1229,0,0,PASS
+161,"TWINE",native_lab,32,32,1230,1,0,PASS
+162,"Twofish",providers,32,32,1229,0,0,PASS
+163,"Vernam Cipher",lab,32,32,1229,0,0,PASS
+164,"Vigenère",classical,12,12,1205,0,0,PASS
+165,"VMPC",providers,32,32,1230,0,0,PASS
+166,"XChaCha20-Poly1305",lab,32,72,1278,0,0,PASS
+167,"Xoodyak",providers,32,48,1248,0,0,PASS
+168,"XSalsa20",providers,32,32,1229,0,0,PASS
+169,"XTEA",providers,32,32,1230,0,0,PASS
+170,"XTS-AES-256 (two AES-256 keys)",lab,32,32,1229,0,0,PASS
+171,"XXTEA",lightweight,32,32,1231,0,0,PASS
+172,"ZUC",providers,32,32,1229,0,0,PASS

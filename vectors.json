@@ -1,0 +1,338 @@
+[
+  {
+    "id": 2,
+    "key": "1223456789abcdef",
+    "iv": "000134",
+    "plaintext": "000000000000000000000000000000000000000000000000000000000000",
+    "ciphertext": "534eaa582fe8151ab6e1855a728c0024fd35a35d5fb6526d32f906df1ac0",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 3,
+    "key": "00fcffffffffffff",
+    "iv": "000021",
+    "plaintext": "000000000000000000000000000000000000000000000000000000000000",
+    "ciphertext": "f4512cac13593764460b722dadd5004800d4328e16a14dcd7b9722265100",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 4,
+    "key": "2BD6459F82C5BC00",
+    "iv": "24F20F",
+    "plaintext": "000000000000000000000000000000",
+    "ciphertext": "889EEAAF9ED1BA1ABBD8436232E440",
+    "source": "libosmocore a5_test.c"
+  },
+  {
+    "id": 5,
+    "key": "3D43C388C9581E337FF1F97EB5C1F85E",
+    "iv": "35D2CF",
+    "plaintext": "000000000000000000000000000000",
+    "ciphertext": "A2FE3034B6B22CC4E33C7090BEC340",
+    "source": "libosmocore a5_test.c"
+  },
+  {
+    "id": 18,
+    "key": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+    "iv": "101112131415161718191a1b1c1d1e1f2021222324252627",
+    "plaintext": "112233445566778899aabbccddee",
+    "ciphertext": "8c4b814216140fc9b34a41716aa61633ea66abe16b2f6e4bceeda6e9077f",
+    "source": "miscreant PMAC-SIV TV1"
+  },
+  {
+    "id": 43,
+    "key": "ffeeddccbbaa99887766554433221100",
+    "iv": "",
+    "plaintext": "000102030405060708090a0b0c0d0e0f",
+    "ciphertext": "de2bf2fd9b74aacdf1298555459494fd",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 45,
+    "key": "27A6781A43F364BC916708D5FBB5AEFE",
+    "iv": "54CD94FFD0670A58",
+    "plaintext": "5734F006D8D88A3E",
+    "ciphertext": "A17D6BD4BEEB996F",
+    "source": "craft.py"
+  },
+  {
+    "id": 50,
+    "key": "000102030405060708090A0B0C0D0E0F",
+    "iv": "000102030405060708090A0B0C0D0E0F",
+    "plaintext": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "ciphertext": "F2EDDAB10170B9304B817E64EBCC175C7DD809D9EA27D6D5777A103ECFB4AD8FF54C098DD11AB3AD8E955D2FCB47D52C",
+    "source": "lightweight-crypto DryGASCON128k16 #1057"
+  },
+  {
+    "id": 58,
+    "key": "000102030405060708090a0b0c0d0e0f",
+    "iv": "",
+    "plaintext": "0001000200030004",
+    "ciphertext": "f158cba2fbdb6747",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 59,
+    "key": "000102030405060708090A0B0C0D0E0F",
+    "iv": "000102030405060708090A0B0C",
+    "plaintext": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "ciphertext": "BF2B42BD8F859F5B5AB8BEE9A582E55CAE78AFF13D34811799D0CADAD1CDFD472BB423A7617936918ECA9BB4A02E334A",
+    "source": "lightweight-crypto PAEF-ForkSkinny-128-288 #1057"
+  },
+  {
+    "id": 62,
+    "key": "000102030405060708090A0B0C0D0E0F",
+    "iv": "",
+    "plaintext": "000102030405060708090A0B0C0D0E0F",
+    "ciphertext": "A94AF7F9BA181DF9B2B00EB7DBFA93DF",
+    "source": "lightweight-crypto gift128b_1"
+  },
+  {
+    "id": 63,
+    "key": "00000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "ac75f734efc32bf6",
+    "source": "lightweight-crypto gift64n_1"
+  },
+  {
+    "id": 73,
+    "key": "00112233445566778899aabbccddeeff",
+    "iv": "",
+    "plaintext": "7766554433221100",
+    "ciphertext": "d8e643e5729fce23",
+    "source": "FELICS HIGHT_64_128_v01"
+  },
+  {
+    "id": 77,
+    "key": "00112233445566778899aabbccddeeff",
+    "iv": "",
+    "plaintext": "0123456789abcdeffedcba9876543210",
+    "ciphertext": "849e0f0682f50cd588ae073006a10bee",
+    "source": "idea_nxt test_vectors.c"
+  },
+  {
+    "id": 80,
+    "key": "80000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "4b58a771afc7e5e8",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 81,
+    "key": "80000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "49a4ce32ac190e3f",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 84,
+    "key": "dcfeefcdab8967452301",
+    "iv": "",
+    "plaintext": "efcdab8967452301",
+    "ciphertext": "260ceeebd879714b",
+    "source": "FELICS LBlock_64_80_v01"
+  },
+  {
+    "id": 86,
+    "key": "0123456789abcdeffedc",
+    "iv": "",
+    "plaintext": "0123456789abcdef",
+    "ciphertext": "a9625a9c59fcb942",
+    "source": "FELICS LED_64_80_v01"
+  },
+  {
+    "id": 89,
+    "key": "ffeeddccbbaa99887766554433221100f0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+    "iv": "",
+    "plaintext": "fedcba9876543210",
+    "ciphertext": "4ee901e5c2d8ca3d",
+    "source": "RFC 8891 Appendix A"
+  },
+  {
+    "id": 90,
+    "key": "92f09952c625e3e9d7a060f714c0292b",
+    "iv": "ba912e6f1055fed2",
+    "plaintext": "308e8a07f168f517",
+    "ciphertext": "971ea01a86b410bb",
+    "source": "skinny-c testMantis8"
+  },
+  {
+    "id": 91,
+    "key": "00000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "80000000000000000000000000000000",
+    "ciphertext": "d962efeba75817bf6ed24bbbb5b7820d",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 96,
+    "key": "00000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "3c9cceda2bbd449a",
+    "source": "Midori64 zero test"
+  },
+  {
+    "id": 97,
+    "key": "80000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "b5eda7d64fcd2a02",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 107,
+    "key": "",
+    "iv": "00000000000000000000000000000000",
+    "plaintext": "00000000000000000000",
+    "ciphertext": "d52d45c605fd7a67748def7bfe7aebdc1a8b43362f2893800dbc",
+    "source": "Phelix Appendix A case 1"
+  },
+  {
+    "id": 107,
+    "key": "0000000001000000020000000300000004000000050000000600000007000000",
+    "iv": "00000001010000010200000103000001",
+    "plaintext": "000102030102030402030405030405060405060705060708060708090708090a",
+    "ciphertext": "b5fc4bf5bc640a56003d596d334ba594a5487b4e308edb05a7d62f234514024adb0c22c466bdcde4e32903f79ae542d1",
+    "source": "Phelix Appendix A case 2"
+  },
+  {
+    "id": 109,
+    "key": "11003322554477669988",
+    "iv": "",
+    "plaintext": "efcdab8967452301",
+    "ciphertext": "5640f83599ff2b8d",
+    "source": "FELICS Piccolo_64_80_v01"
+  },
+  {
+    "id": 113,
+    "key": "00000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "ffffffffffffffff",
+    "ciphertext": "d70e60680a17b956",
+    "source": "FELICS PRIDE_64_128_v01"
+  },
+  {
+    "id": 114,
+    "key": "ffeeddccbbaa99887766554433221100",
+    "iv": "",
+    "plaintext": "efcdab8967452301",
+    "ciphertext": "29ebb59fb1ea67fc",
+    "source": "FELICS PRINCE_64_128_v01"
+  },
+  {
+    "id": 115,
+    "key": "84be85ce9804e94bec2802d4e0a488e9",
+    "iv": "477d469dec0b8762",
+    "plaintext": "fb623599da6e8127",
+    "ciphertext": "3ee99a6c82af0c38",
+    "source": "qarma.py 5 rounds"
+  },
+  {
+    "id": 123,
+    "key": "ffffffffffffffffffff",
+    "iv": "",
+    "plaintext": "ffffffffffffffff",
+    "ciphertext": "9945aa34ae3d0112",
+    "source": "FELICS RECTANGLE_64_80_v01"
+  },
+  {
+    "id": 133,
+    "key": "00000000000000010000000000000001",
+    "iv": "",
+    "plaintext": "0102030405060708",
+    "ciphertext": "414c545ab6994af7",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 134,
+    "key": "2923be84e16cd6ae529049f1f1bbe9eb",
+    "iv": "",
+    "plaintext": "b3a6db3c870c3e99245e0d1c06b747de",
+    "ciphertext": "e01fb60a0cff54467f0d59f90939a5dc",
+    "source": "LibTomCrypt saferp_test"
+  },
+  {
+    "id": 137,
+    "key": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "iv": "000102030405060708090A0B0C0D0E0F",
+    "plaintext": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "ciphertext": "73A3610620A34B523A47EA4EDDFF83AC52370B3A1643965ACE464BE43F5033F526924135CC6365AE1F2765DDE2E886571678377F1CE3639CFE28ABB98B336F82",
+    "source": "lightweight-crypto SATURNIN-CTR-Cascade #1057"
+  },
+  {
+    "id": 142,
+    "key": "00000000000000000000000000000000",
+    "iv": "",
+    "plaintext": "0000000000000000",
+    "ciphertext": "214bcf4e7716420a",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 144,
+    "key": "df889548cfc7ea52d296339301797449ab588a34a47f1ab2dfe9c8293fbea9a5ab1afac2611012cd8cef952618c3ebe8",
+    "iv": "",
+    "plaintext": "a3994b66ad85a3459f44e92b08f550cb",
+    "ciphertext": "94ecf589e2017c601b38c6346a10dcfa",
+    "source": "lightweight-crypto skinny128_384_1"
+  },
+  {
+    "id": 145,
+    "key": "000102030405060708090A0B0C0D0E0F",
+    "iv": "000102030405060708090A0B0C0D0E0F",
+    "plaintext": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "ciphertext": "241F0DAC2C5DDA488F0E68CADBF2CC9F67EF4064A3ED5F36CC0BA74D192736359B074C23991F13AD9FC3B06AAC56AA8B",
+    "source": "lightweight-crypto SKINNY-AEAD-M1 #1057"
+  },
+  {
+    "id": 150,
+    "key": "80000000000000000000000000000000",
+    "iv": "01234567aaaaaaaa0000000000000000",
+    "plaintext": "00000000",
+    "ciphertext": "6219e5c6",
+    "source": "SNOW 1.0 TestVectors.Ref"
+  },
+  {
+    "id": 151,
+    "key": "80000000000000000000000000000000",
+    "iv": "00000000000000000000000000000000",
+    "plaintext": "0000000000000000",
+    "ciphertext": "8d590ae9a74a7d05",
+    "source": "SNOW 2.0 TestVectors.Ref"
+  },
+  {
+    "id": 152,
+    "key": "2bd6459f82c5b300952c49104881ff48",
+    "iv": "ea024714ad5c4d84df1f9b251c0bf45f",
+    "plaintext": "0000000000000000",
+    "ciphertext": "abee97047ac31373",
+    "source": "CryptoMobile snow3g_testset_1"
+  },
+  {
+    "id": 155,
+    "key": "000102030405060708090a0b0c0d0e0f",
+    "iv": "",
+    "plaintext": "000102030405060708090a0b0c0d0e0f",
+    "ciphertext": "7c3491d94994e70f0ec2e7a5ccb5a14f",
+    "source": "Cryptopunk vectors"
+  },
+  {
+    "id": 158,
+    "key": "000102030405060708090A0B0C0D0E0F",
+    "iv": "000102030405060708090A0B",
+    "plaintext": "000102030405060708090A0B0C0D0E0F101112131415161718191A1B1C1D1E1F",
+    "ciphertext": "02858D83ACAB98980422AA6932D22C11F83E1BF163D44F6082FA200AE0E7D8D4F796B1B8D9707EBD",
+    "source": "lightweight-crypto TinyJAMBU-128 #1057"
+  },
+  {
+    "id": 161,
+    "key": "00112233445566778899",
+    "iv": "",
+    "plaintext": "1032547698badcfe",
+    "ciphertext": "c7f1f0081bfdc982",
+    "source": "FELICS TWINE_64_80_v01"
+  }
+]
