@@ -18,6 +18,10 @@ if ($Full) {
     Assert-ProgramSuccess
     $rows = Import-Csv run.csv
     if ($rows.Count -ne 172 -or ($rows | Where-Object status -ne 'PASS') -or ($rows | Measure-Object vectors -Sum).Sum -ne 42 -or ($rows | Measure-Object rejected -Sum).Sum -ne 20) { throw 'Incomplete test coverage' }
+    g++ -std=c++20 -O1 "-I$env:JAVA_HOME/include" "-I$env:JAVA_HOME/include/win32" regression.cpp -o regression.exe -lcrypto -lgmpxx -lgmp
+    Assert-ProgramSuccess
+    .\regression.exe
+    Assert-ProgramSuccess
     Write-Output '172 profiles passed, 42 vectors passed, 20 altered inputs rejected.'
 }
 

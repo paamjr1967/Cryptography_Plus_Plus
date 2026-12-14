@@ -1,6 +1,6 @@
-# Cryptography_Plus_Plus
+# Cryptography++
 
-Reversible post-encryption wrapping with ML-KEM-768 and keyed dummy-bit insertion
+Cryptography++ for reversible post-encryption wrapping with ML-KEM-768 and keyed dummy-bit insertion
 
 https://github.com/paamjr1967/Cryptography_Plus_Plus
 
@@ -8,7 +8,7 @@ C++20 research software. Start with User_Manual.pdf. See Developer_Manual.pdf fo
 
 ## Build and recover a record
 
-This research program adds an authenticated outer record to an existing ciphertext. The separate seal command creates a demonstration AES-256-GCM ciphertext first. Use synthetic data only. The project has no independent security audit.
+Cryptography++ adds an authenticated outer record to an existing ciphertext. The separate seal command creates a demonstration AES-256-GCM ciphertext first. Use synthetic data only. The project has no independent security audit.
 
 ### 1   Prepare Windows x64
 
@@ -87,9 +87,9 @@ The build runs the core self-test, compiles prepare.cpp and fetches the pinned i
 
 ### 2   Read the evidence
 
-The expected summary is 172 passing profiles, 42 matching vectors across 41 profiles and 20 rejections across ten profiles. Four lightweight checks run before CSV generation. The lab exits with a nonzero status if a profile fails. Inspect stderr and the row ID before repeating a failed case.
+The expected summary is 172 passing profiles, 42 matching vectors across 41 profiles and 20 rejections across ten profiles. Four lightweight checks run before CSV generation. The regression driver also checks 60 paired trials, six algebra examples, 63 trace differences and three exact error bounds. The lab exits with a nonzero status if a profile fails. Inspect stderr and the row ID before repeating a failed case.
 
-The supplied results.csv, selftest.txt and study.txt record the reference run. Random keys, ciphertext lengths and wall times can change. Compare recovery outcomes and structural bounds. The last five study rows count misplaced chunk rejections. A single chunk has no alternate index.
+The supplied results.csv, selftest.txt, regression.txt and study.txt record the reference run. Random keys, ciphertext lengths and wall times can change. Compare recovery outcomes and structural bounds. The last five study rows count misplaced chunk rejections. A single chunk has no alternate index.
 
 ### 3   Resolve build errors
 

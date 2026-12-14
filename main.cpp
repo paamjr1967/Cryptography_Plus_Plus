@@ -215,7 +215,7 @@ void study() {
 int main(int argc, char **argv) try {
   vector<B> a(argv, argv + argc);
   if (argc < 2) {
-    cout << "Commands: selftest | study | init VAULT | seal/open/wrap/unwrap "
+    cout << "Cryptography++  |  KDBI-PQ\nCommands: selftest | study | init VAULT | seal/open/wrap/unwrap "
             "VAULT INPUT OUTPUT ID GENERATION | sigkey ALGORITHM DIR | "
             "sign/verify ALGORITHM DIR RECORD SIGNATURE\n";
     return 0;

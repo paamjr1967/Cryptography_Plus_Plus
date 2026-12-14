@@ -1,0 +1,4 @@
+60 paired base checks PASS
+6 algebra checks PASS
+28 forward and 35 inverse bit differences PASS
+3 rational error bounds PASS
